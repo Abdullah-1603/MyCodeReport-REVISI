@@ -1,0 +1,27 @@
+========== LAPORAN MYCODEREPORT ==========
+Analisis file Python (.py)
+
+No.  Nama File                        Baris    Kode  Fungsi  Panjang   TODO  FIXME
+---------------------------------------------------------------------------
+1    tests/__init__.py                    1       1       0        0      0      0
+2    models.py                           27      23       2        0      0      0
+3    tests/tests_reporter.py             40      33       4        0      0      0
+4    test_thread.py                      43      33       2        0      0      0
+5    test_main.py                        70      61       5        1      0      0
+6    reporter.py                         77      64       2        0      0      0
+7    main.py                            109      86       3        0      0      0
+8    tests/test_analyzer.py             156     126      24        0      0      0
+     PERINGATAN: File terlalu besar!
+9    analyzer.py                        210     178       9        0      0      0
+     PERINGATAN: File terlalu besar!
+
+RINGKASAN
+Jumlah file Python : 9
+Total baris        : 733
+Total baris kode   : 605
+Total fungsi       : 51
+Total ukuran       : 26608 byte
+Total TODO         : 0
+Total FIXME        : 0
+Pekerjaan tertunda : 0
+Kelompok file identik: 0
